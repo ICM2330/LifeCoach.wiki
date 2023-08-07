@@ -7,9 +7,11 @@
 ## _**Integrantes del Grupo:**_
 
 ### Juan Francisco Ramírez Escobar
-> Estudiante de sexto semestre en ingeniería de sistemas.
-> Experiencía con lenguajes de programación C++, Java, Python, HTML, PL-SQL, Kotlin.
-> Amo el deporte, especialmente el futból en todas sus formas (Verlo, practicarlo).
+* Estudiante de sexto semestre en ingeniería de sistemas.
+* Experiencía con lenguajes de programación C++, Java, Python, HTML, PL-SQL, Kotlin.
+* Me gusta la actividad física, especialmente correr y jugar al futból.
+
+
 
 
 - Esteban Salazar Arbeláez

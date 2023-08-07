@@ -6,7 +6,7 @@
 
 ## _**Integrantes del Grupo:**_
 
-> ### Juan Francisco Ramírez Escobar
+> Juan Francisco Ramírez Escobar
 * Estudiante de sexto semestre en ingeniería de sistemas.
 * Experiencía con lenguajes de programación C++, Java, Python, HTML, PL-SQL, Kotlin.
 * Me gusta la actividad física, especialmente correr y jugar al futból.

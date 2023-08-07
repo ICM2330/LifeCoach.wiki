@@ -1,6 +1,6 @@
 # Bienvenidos a la WIKI de LifeCoach 365
 
-[Logo_LifeCoach365](https://github.com/ICM2330/LifeCoach/blob/main/wiki_images/Logo_LifeCoach365.jpeg)
+![](https://github.com/ICM2330/LifeCoach/blob/main/wiki_images/JFRE_GH.jpeg)
 
 
 ## Grupo Innovation Crew

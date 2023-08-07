@@ -10,7 +10,8 @@
 </p>
 
 <h1 align = "center"> Acerca del equipo... Innovation Crew ✔️ </h1>
-<p align = "justify> La implementación del proyecto para la construcción de la aplicación LifeCoach_365, se llevara a cabo por un grupo de seis estudiantes de ingeniería de sistemas de la Pontificia Universidad Javeriana, a continuación, se presenta una breve descripción de cada uno de ellos: </p>
+
+<p align = "justify"> La implementación del proyecto para la construcción de la aplicación LifeCoach_365, se llevara a cabo por un grupo de seis estudiantes de ingeniería de sistemas de la Pontificia Universidad Javeriana, a continuación, se presenta una breve descripción de cada uno de ellos: </p>
 
 <h2 align = "left"> <b> <u> Integrantes del Grupo:</b></u> 👷 </h2>
 

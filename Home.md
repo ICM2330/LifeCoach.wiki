@@ -4,11 +4,11 @@
   <img src="https://github.com/ICM2330/LifeCoach/blob/main/wiki_images/Logo_LifeCoach365.jpeg" alt="Logo LifeCoach 365" width="35%" height="42%">
 </p>
 
-## Grupo Innovation Crew
+# Grupo Innovation Crew
 
-## _**Integrantes del Grupo:**_
+# _**Integrantes del Grupo:**_ 👷
 
-### Juan Francisco Ramírez Escobar
+## Juan Francisco Ramírez Escobar
 <p align = "center">
    <img src="https://github.com/ICM2330/LifeCoach/blob/main/wiki_images/JFRE_GH.jpeg" alt="Imágen Juan Francisco Ramírez" width="35%" height="42%">
 </p>
@@ -20,8 +20,8 @@
 
 
 
-### Esteban Salazar Arbeláez
-### Javier Alejandro Moyano Cipamocha
-### Juan Camilo Sánchez Urrego
-### Sofia Cespedes Vargas
+## Esteban Salazar Arbeláez
+## Javier Alejandro Moyano Cipamocha
+## Juan Camilo Sánchez Urrego
+## Sofia Cespedes Vargas
 
